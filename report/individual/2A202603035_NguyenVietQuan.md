@@ -9,7 +9,7 @@
 
 Ghi **trước** khi chạy `scripts/pp_sweep.py`, rồi commit và push ngay (lịch sử commit là bằng chứng thời điểm viết). Không sửa phần này sau khi có kết quả.
 
-- Tham số tôi nghĩ giảm công sửa nhiều nhất: tăng score_thr và min_points.
+- Tham số tôi nghĩ giảm công sửa nhiều nhất: score_thr = 0.4 và min_points = 5.
 - Vì sao (nhìn ảnh BEV tập A: box thừa nhiều hay box sót nhiều?): Ảnh BEV tập A xuất hiện nhiều box thừa, những box thừa thường hay vẽ vào những vật khác không liên quan và có ngưỡng score thấp, 
 việc tăng score_thr và min_points sẽ giúp loại bỏ số box thừa nhưng phải tăng ở mức vừa phải để tránh mất box thật.
 
